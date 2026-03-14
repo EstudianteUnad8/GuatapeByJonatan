@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Colombia Travel Bucket List - Guatapé</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+background:#f2f5f9;
+color:#333;
+}
+
+/* HEADER */
+
+header{
+background:linear-gradient(120deg,#0066ff,#00b4ff);
+color:white;
+text-align:center;
+padding:50px 20px;
+}
+
+header h1{
+font-size:2.2rem;
+margin-bottom:10px;
+}
+
+/* NAVBAR */
+
+nav{
+background:white;
+box-shadow:0 2px 6px rgba(0,0,0,0.1);
+position:sticky;
+top:0;
+}
+
+nav ul{
+display:flex;
+justify-content:center;
+list-style:none;
+flex-wrap:wrap;
+}
+
+nav li{
+margin:10px;
+}
+
+nav a{
+text-decoration:none;
+color:#0066ff;
+font-weight:bold;
+padding:8px 14px;
+border-radius:6px;
+transition:0.3s;
+}
+
+nav a:hover{
+background:#0066ff;
+color:white;
+}
+
+/* MAIN CONTAINER */
+
+.container{
+max-width:1100px;
+margin:auto;
+padding:25px;
+}
+
+/* SECTIONS */
+
+section{
+background:white;
+padding:30px;
+margin-bottom:25px;
+border-radius:12px;
+box-shadow:0 4px 10px rgba(0,0,0,0.08);
+}
+
+section h2{
+color:#0066ff;
+margin-bottom:15px;
+}
+
+/* IMAGE GRID */
+
+.images{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:15px;
+margin-top:20px;
+}
+
+.images img{
+width:100%;
+border-radius:10px;
+height:220px;
+object-fit:cover;
+}
+
+/* BUTTON */
+
+button{
+background:#0066ff;
+color:white;
+border:none;
+padding:10px 18px;
+border-radius:6px;
+cursor:pointer;
+margin-top:10px;
+}
+
+button:hover{
+background:#004ecc;
+}
+
+/* FOOTER */
+
+footer{
+text-align:center;
+background:#222;
+color:white;
+padding:20px;
+margin-top:20px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+header h1{
+font-size:1.6rem;
+}
+
+nav ul{
+flex-direction:column;
+align-items:center;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Colombia Travel Bucket List</h1>
+<p>Travel Blog by Jonatan Rodríguez Tovar</p>
+</header>
+
+<nav>
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#places">Where to Go</a></li>
+<li><a href="#activities">What to Do</a></li>
+<li><a href="#tips">Travel Tips</a></li>
+</ul>
+</nav>
+
+<div class="container">
+
+<section id="home">
+
+<h2>Guatapé – Antioquia</h2>
+
+<p>
+Guatapé is one of the most beautiful towns in Colombia. It is famous for its colorful houses and the giant rock called Piedra del Peñol. Many tourists visit this place every year because the landscape is amazing.
+</p>
+
+<p>
+Last year I visited Guatapé with my friends and it was a great experience. I used to see pictures of this place on the internet, but visiting it in person was much better. If you travel to Antioquia, Guatapé should definitely be on your bucket list.
+</p>
+
+<div class="images">
+
+<img src="https://boatohotel.com/wp-content/uploads/2025/05/5.jpg">
+
+<img src="https://i.pinimg.com/564x/a9/a6/dd/a9a6dd451451e6e71c53006e7e901b90.jpg">
+
+<img src="https://viajandox.com.co/uploads/Embalse%20Pe%C3%B1ol-Guatap%C3%A9%20_1.jpg">
+
+<img src="https://cloudfront-us-east-1.images.arcpublishing.com/semana/KRRPS2VCSRFMHAAIFEB6GVK7VE.jpg">
+
+</div>
+
+</section>
+
+<section id="places">
+
+<h2>Where to Go</h2>
+
+<p>
+One place you must visit is La Piedra del Peñol. You have to climb many stairs to go up the rock, but the view from the top is incredible. From there you can look around and see the lake and many small islands.
+</p>
+
+<p>
+You should also visit the town of Guatapé. You can walk around the colorful streets and check out the traditional decorations called zócalos. The atmosphere is relaxed and many tourists enjoy taking photos.
+</p>
+
+</section>
+
+<section id="activities">
+
+<h2>What to Do</h2>
+
+<p>If you climb the rock, you will see an amazing view of the lake.</p>
+
+<p>You should take a boat tour around the reservoir.</p>
+
+<p>If you walk around the town, you will find beautiful streets and local shops.</p>
+
+<p>You could try local food in restaurants near the lake.</p>
+
+<button onclick="travelTip()">Show Travel Tip</button>
+
+<p id="tip"></p>
+
+</section>
+
+<section id="tips">
+
+<h2>Travel Tips</h2>
+
+<ul>
+
+<li>You should visit early in the morning to avoid crowds.</li>
+
+<li>You must bring sunscreen and water because the weather can be hot.</li>
+
+<li>You have to wear comfortable shoes if you want to climb the rock.</li>
+
+<li>You must not forget your camera because the views are amazing.</li>
+
+</ul>
+
+</section>
+
+</div>
+
+<footer>
+
+<p>Blog created by Jonatan Rodríguez Tovar</p>
+
+</footer>
+
+<script>
+
+function travelTip(){
+
+document.getElementById("tip").innerHTML =
+"If you arrive early in the morning, you will enjoy the view of Guatapé with fewer tourists.";
+
+}
+
+</script>
+
+</body>
+</html>
